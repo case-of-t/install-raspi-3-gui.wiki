@@ -35,3 +35,8 @@ raspi-config
 または矢印キーや<kbd>Tab</kbd>キー、<kbd>Shift</kbd>＋<kbd>Tab</kbd>キーでメニューから下の OK / Cancelなどに移動して Enterキー（スペースかも）で決定します。
 
 設定方法に関しては他ページや他サイトを参考にしてください。
+
+## 終了する
+
+黒い画面で `exit`<kbd>Enter</kbd>でrootを抜けて、もう一度`exit`<kbd>Enter</kbd>でターミナルを終了します。  
+黒い画面の時に 右上の×ボタン（ウィンドウを閉じる）で終了しても問題ありません。
