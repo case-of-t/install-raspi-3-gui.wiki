@@ -1,1 +1,1 @@
-Welcome to the install-raspi-3-gui wiki!
+GUI でインストールした Raspberry pi 3 のキーボードなどの設定のやり方
